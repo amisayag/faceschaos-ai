@@ -1,2 +1,2 @@
 # faceschaos-ai
-Local LLM for blurry pictures
+NAFNet by megvii-model, MIT License
